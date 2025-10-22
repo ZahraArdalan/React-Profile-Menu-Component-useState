@@ -22,7 +22,7 @@ Clicking the profile again closes the menu.
 
 Clone or download the project:
 
-- git clone https://github.com/username/project-name.git
+- git clone https://github.com/ZahraArdalan/React-Profile-Menu-Component-useState
 - cd project-name
 
 
