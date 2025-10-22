@@ -1,0 +1,80 @@
+.profil-menu-container{
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100vw;
+    height: 100vh;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(44, 57, 68);
+    
+}
+.avatar{
+    width: 92px;
+    height: 92px;
+    border-radius: 50%;
+    overflow: hidden;
+    cursor: pointer;
+    border: 2px solid gray;
+    transition: transform .3s;
+
+}
+.avatar:hover{
+    transform: scale(1.1);
+}
+.avatar img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.menu-dropdown{
+    position: fixed;
+    top: 50%;
+    left: 52%;
+    width: 220pxpx;
+    background-color: rgb(198, 210, 220);
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    z-index: 1000;
+    animation: fadeIn 0.3s ease-in-out;
+
+}
+@keyframes fadeIn{
+    from{
+        opacity: 0;
+        transform: translateY(-10%);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.menu-header{
+    padding: 12px;
+    border-bottom:  1px solid #eee;
+    background-color:rgb(130, 122, 168) ;
+    border-radius: 15px  15px 0 0;
+    text-align: center;
+}
+.menu-header strong{
+    display: contents;
+    font-size: 16px;
+
+}
+.menu-header small{
+    color: #313e8e;
+    font-size: 13px;
+}
+.menu-dropdown ul{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+.menu-dropdown  ul li{
+    padding: 12px  16px;
+    color: #070e4f;
+    cursor: pointer;
+
+}
